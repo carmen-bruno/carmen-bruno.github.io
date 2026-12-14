@@ -70,7 +70,7 @@ h1 {
 /* Short description: normal text instead of small capitals */
 .card p.description {
     margin-top: 1em;
-    color: #444;
+    color: #340000;
     font-family: Georgia, serif;
     font-size: 1em;
     text-transform: none;
