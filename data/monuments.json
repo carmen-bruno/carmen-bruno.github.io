@@ -1,0 +1,34 @@
+[
+    {
+        "name": "Cattedrale di Palermo",
+        "type": "Church",
+        "unesco": true,
+        "year": 1185,
+        "image": "images/cattedrale.png",
+        "description": "La Cattedrale di Palermo è un capolavoro architettonico"
+    },
+    {
+        "name": "Palazzo della Zisa",
+        "type": "Palace",
+        "unesco": true,
+        "year": 1165,
+        "image": "images/La_Zisa.JPEG",
+        "description": "Il Castello della Zisa è un elegante palazzo normanno-arabo"
+    },
+    {
+        "name": "Teatro Massimo",
+        "type": "Theatre",
+        "unesco": false,
+        "year": 1897,
+        "image": "images/teatro_massimo.JPEG",
+        "description": "Il Teatro Massimo di Palermo è il più grande teatro lirico d'Italia"
+    },
+    {
+        "name": "San Giovanni degli Eremiti",
+        "type": "Church",
+        "unesco": true,
+        "year": 1136,
+        "image": "images/san-giovanni-degli-eremiti.JPEG",
+        "description": "La chiesa è celebre per le sue cinque cupole rosse arabo-normanne e il chiostro"
+    }
+]
